@@ -31,3 +31,6 @@ DOMAIN,static.ess.apple.com
 DOMAIN,paymentrelayservice-wpc-device.apple.com
 DOMAIN,paymentrelayservice.apple.com
 DOMAIN,pay.apple.com
+DOMAIN,aidc.apple.com
+DOMAIN,identity.ess.apple.com
+DOMAIN,registration.ess.apple.com
