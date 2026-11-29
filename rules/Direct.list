@@ -38,5 +38,4 @@ DOMAIN,download.gfe.nvidia.com
 DOMAIN,gld.push.samsungosp.com
 DOMAIN-SUFFIX,pool.ntp.org
 DOMAIN,acme-v02.api.letsencrypt.org
-DOMAIN,auth-arc-prod.ros.rockstargames.com
 DOMAIN-SUFFIX,avscan.cc
