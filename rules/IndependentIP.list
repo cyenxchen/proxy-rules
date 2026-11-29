@@ -5,9 +5,6 @@ DOMAIN-SUFFIX,emvtds.bkm.com.tr
 DOMAIN-SUFFIX,ispos3d.isbank.com.tr
 DOMAIN-SUFFIX,oyunfor.com
 DOMAIN-SUFFIX,x.ai
-DOMAIN,paymentrelayservice-wpc-device.apple.com
-DOMAIN,paymentrelayservice.apple.com
-DOMAIN,pay.apple.com
 DOMAIN-SUFFIX,cleanip.io
 DOMAIN-SUFFIX,iprisk.top
 PROCESS-NAME,codex
