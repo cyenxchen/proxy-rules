@@ -34,3 +34,4 @@ DOMAIN,pay.apple.com
 DOMAIN,aidc.apple.com
 DOMAIN,identity.ess.apple.com
 DOMAIN,registration.ess.apple.com
+DOMAIN-SUFFIX,apple.com
