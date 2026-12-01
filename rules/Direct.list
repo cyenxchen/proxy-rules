@@ -39,3 +39,4 @@ DOMAIN,gld.push.samsungosp.com
 DOMAIN-SUFFIX,pool.ntp.org
 DOMAIN,acme-v02.api.letsencrypt.org
 DOMAIN-SUFFIX,avscan.cc
+DOMAIN,cdn.ego.app
