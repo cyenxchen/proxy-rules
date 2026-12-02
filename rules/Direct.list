@@ -36,6 +36,7 @@ DOMAIN,srv02.codefusion.technology
 DOMAIN,srv01.codefusion.technology
 DOMAIN,download.gfe.nvidia.com
 DOMAIN-SUFFIX,synology.com
+DOMAIN-SUFFIX,synologydownload.com
 DOMAIN,gld.push.samsungosp.com
 DOMAIN-SUFFIX,pool.ntp.org
 DOMAIN,acme-v02.api.letsencrypt.org
