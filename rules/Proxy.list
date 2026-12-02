@@ -409,7 +409,6 @@ DOMAIN,api.iconify.design
 DOMAIN,api2.iconify.design
 DOMAIN-SUFFIX,cursorvm.com
 DOMAIN,login.tailscale.com
-DOMAIN,api.insight.synology.com
 DOMAIN,sessions.bugsnag.com
 DOMAIN-SUFFIX,sigstore.dev
 DOMAIN-SUFFIX,quiet.md
