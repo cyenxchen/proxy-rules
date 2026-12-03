@@ -204,7 +204,8 @@ DOMAIN-SUFFIX,amazonaws.com
 DOMAIN-SUFFIX,iturrit.com
 DOMAIN-SUFFIX,virtualbox.org
 DOMAIN-SUFFIX,shapr3d.com
-DOMAIN-SUFFIX,tailscale.com
+DOMAIN,tailscale.com
+DOMAIN,controlplane.tailscale.com
 DOMAIN-SUFFIX,zimaspace.com
 DOMAIN-SUFFIX,bandwagonhost.com
 DOMAIN-SUFFIX,min.io
@@ -408,6 +409,7 @@ DOMAIN,api.readfrog.app
 DOMAIN,api.iconify.design
 DOMAIN,api2.iconify.design
 DOMAIN-SUFFIX,cursorvm.com
+DOMAIN,login.tailscale.com
 DOMAIN,sessions.bugsnag.com
 DOMAIN-SUFFIX,sigstore.dev
 DOMAIN-SUFFIX,quiet.md
@@ -417,6 +419,7 @@ DOMAIN-SUFFIX,gitlab.com
 DOMAIN-SUFFIX,ctfassets.net
 DOMAIN-SUFFIX,revenuecat.com
 DOMAIN-SUFFIX,8-lives-cat.io
+DOMAIN,log.tailscale.com
 DOMAIN-SUFFIX,u.expo.dev
 DOMAIN-SUFFIX,cdn.ldstatic.com
 DOMAIN-SUFFIX,cdn3.ldstatic.com
@@ -439,6 +442,7 @@ DOMAIN-SUFFIX,siamparagon.org
 DOMAIN-SUFFIX,api-huacloud.com
 DOMAIN-SUFFIX,hashicorp.com
 DOMAIN-SUFFIX,packagecloud.io
+DOMAIN,pkgs.tailscale.com
 DOMAIN-SUFFIX,vercel-storage.com
 DOMAIN-SUFFIX,mason-registry.dev
 DOMAIN-SUFFIX,ueiwsp.com
