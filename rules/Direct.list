@@ -22,6 +22,8 @@ DOMAIN,steampipe-tr.akamaized.net
 DOMAIN,steampipe.akamaized.net
 DOMAIN,xz.pphimalayanrt.com
 
+DOMAIN-SUFFIX,stable-mirror.omarchy.org
+
 # NVIDIA driver downloads and update services; telemetry is not included.
 DOMAIN-SUFFIX,download.nvidia.com
 DOMAIN,ota-downloads.nvidia.com
