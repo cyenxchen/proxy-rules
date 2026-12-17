@@ -51,3 +51,4 @@ DOMAIN,acme-v02.api.letsencrypt.org
 DOMAIN-SUFFIX,hinoki.security
 DOMAIN-SUFFIX,avscan.cc
 DOMAIN,cdn.ego.app
+DOMAIN-SUFFIX,email.mistralai.com
