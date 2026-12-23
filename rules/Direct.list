@@ -64,3 +64,6 @@ DOMAIN-SUFFIX,hf-mirror.com
 DOMAIN-SUFFIX,cdn.hf.co
 DOMAIN-SUFFIX,cas-bridge.xethub.hf.co
 DOMAIN-SUFFIX,pytorch.org
+DOMAIN-SUFFIX,ollama.ai
+DOMAIN-SUFFIX,ollama.com
+DOMAIN,dd20bb891979d25aebc8bec07b2b3bbc.r2.cloudflarestorage.com
