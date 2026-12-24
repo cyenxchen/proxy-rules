@@ -1,6 +1,5 @@
 # Steam downloads and CDN selection; other Steam traffic uses the proxy.
 DOMAIN-SUFFIX,steamserver.net
-DOMAIN,api.steampowered.com
 DOMAIN,cs.steampowered.com
 
 # Exact third-party CDN hosts avoid routing unrelated services directly.

@@ -74,7 +74,6 @@ LEGACY_MIHOMO_GROUPS = {
 # same provider domains continue through the upstream Steam proxy rules.
 STEAM_DIRECT_RULES = {
     ("DOMAIN-SUFFIX", "steamserver.net"),
-    ("DOMAIN", "api.steampowered.com"),
     ("DOMAIN", "cs.steampowered.com"),
     ("DOMAIN-SUFFIX", "steamcontent.com"),
     ("DOMAIN", "cdn-ali.content.steamchina.com"),
@@ -102,6 +101,7 @@ STALE_DIRECT_RULES = {
     ("DOMAIN-SUFFIX", "taobao.taobao"),
 }
 NON_DOWNLOAD_STEAM_RULES = {
+    ("DOMAIN", "api.steampowered.com"),
     ("DOMAIN", "steambroadcast-test.akamaized.net"),
     ("DOMAIN", "steambroadcast.akamaized.net"),
     ("DOMAIN", "steambroadcastchat.akamaized.net"),

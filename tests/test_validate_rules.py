@@ -7,6 +7,19 @@ from pathlib import Path
 from validate_rules import parse_rule, validate_mihomo_config, validate_surge_config
 
 
+class SteamRoutingTests(unittest.TestCase):
+    def test_steam_api_is_not_forced_direct(self):
+        direct = Path(__file__).resolve().parents[1] / "rules" / "Direct.list"
+        for line in direct.read_text().splitlines():
+            if not line.startswith(("DOMAIN,", "DOMAIN-SUFFIX,")):
+                continue
+            kind, domain, *_ = line.split(",")
+            host = "api.steampowered.com"
+            self.assertNotEqual(host, domain)
+            if kind == "DOMAIN-SUFFIX":
+                self.assertFalse(host.endswith("." + domain), line)
+
+
 class RuleParsingTests(unittest.TestCase):
     def test_accepts_policy_free_domain_wildcard(self):
         fields, error = parse_rule(

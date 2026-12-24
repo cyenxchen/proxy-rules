@@ -93,6 +93,10 @@ the built-in `DIRECT` policy. The broader upstream Steam and SteamCN lists must
 follow it and use the general proxy policy, so store, community, friends,
 authentication, broadcasts, and game traffic are not made direct by default.
 
+The Steam client uses `api.steampowered.com` to discover login servers. Keep
+this shared API out of `Direct.list` so the upstream Steam rules route it
+through the general proxy. Game content downloads still use `DIRECT`.
+
 The maintained download list follows Valve's public
 [`GetSteamPipeDomains`](https://api.steampowered.com/ISteamDirectory/GetSteamPipeDomains/v1/)
 and content-server directory responses. `steamserver.net` is also direct because
