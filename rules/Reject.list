@@ -1,10 +1,10 @@
 DOMAIN-WILDCARD,*pcdn*.biliapi.net
 DOMAIN-SUFFIX,mcdn.bilivideo.cn
 DOMAIN-SUFFIX,mcdn.bilivideo.com
-DOMAIN,httpdns.bilivideo.com
-DOMAIN,p2p.bilivideo.com
+DOMAIN-SUFFIX,httpdns.bilivideo.com
+DOMAIN-SUFFIX,p2p.bilivideo.com
 DOMAIN-SUFFIX,solseed.cn
 DOMAIN-SUFFIX,szbdyd.com
 DOMAIN-SUFFIX,mountaintoys.cn
-DOMAIN,edge.adobedc.net
-DOMAIN,c01.rdx2.nextlgsdp.com
+DOMAIN-SUFFIX,edge.adobedc.net
+DOMAIN-SUFFIX,c01.rdx2.nextlgsdp.com

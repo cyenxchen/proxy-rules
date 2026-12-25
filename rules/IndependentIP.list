@@ -1,8 +1,8 @@
-DOMAIN-SUFFIX,www.seagm.com
+DOMAIN-SUFFIX,seagm.com
 DOMAIN-SUFFIX,mtcgame.com
 DOMAIN-SUFFIX,paytr.com
-DOMAIN-SUFFIX,emvtds.bkm.com.tr
-DOMAIN-SUFFIX,ispos3d.isbank.com.tr
+DOMAIN-SUFFIX,bkm.com.tr
+DOMAIN-SUFFIX,isbank.com.tr
 DOMAIN-SUFFIX,oyunfor.com
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,cleanip.io
@@ -11,7 +11,7 @@ PROCESS-NAME,codex
 DOMAIN-SUFFIX,ipdata.co
 DOMAIN-SUFFIX,ippure.com
 # IPPure web API for IP details and risk scores.
-DOMAIN,api.123169.xyz
+DOMAIN-SUFFIX,123169.xyz
 DOMAIN-SUFFIX,ip2location.com
 DOMAIN-SUFFIX,ping0.cc
 DOMAIN-SUFFIX,muse.ai

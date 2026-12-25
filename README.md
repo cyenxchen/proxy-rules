@@ -101,8 +101,9 @@ The maintained download list follows Valve's public
 [`GetSteamPipeDomains`](https://api.steampowered.com/ISteamDirectory/GetSteamPipeDomains/v1/)
 and content-server directory responses. `steamserver.net` is also direct because
 the CM session location can affect the selected download cell. Third-party CDN
-hosts use exact `DOMAIN` rules; `steamcontent.com` remains a suffix because
-Valve publishes its cache fleet as `*.steamcontent.com`.
+rules use host-specific suffixes to keep unrelated services on their existing
+routes. Keep `st.dl.eccdnx.com` exact so `broadcast.st.dl.eccdnx.com` stays
+on the proxy. The `steamcontent.com` suffix covers the full cache fleet.
 
 ## Editing
 

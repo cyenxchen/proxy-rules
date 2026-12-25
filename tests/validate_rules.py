@@ -70,27 +70,27 @@ LEGACY_MIHOMO_GROUPS = {
     "🇬🇧 UK",
 }
 # Steam download traffic and the control plane that selects its CDN must use
-# DIRECT. Exact third-party hosts stay narrow so unrelated services under the
+# DIRECT. Third-party suffixes stay narrow so unrelated services under the
 # same provider domains continue through the upstream Steam proxy rules.
 STEAM_DIRECT_RULES = {
     ("DOMAIN-SUFFIX", "steamserver.net"),
-    ("DOMAIN", "cs.steampowered.com"),
+    ("DOMAIN-SUFFIX", "cs.steampowered.com"),
     ("DOMAIN-SUFFIX", "steamcontent.com"),
-    ("DOMAIN", "cdn-ali.content.steamchina.com"),
-    ("DOMAIN", "cdn-qc.content.steamchina.com"),
-    ("DOMAIN", "cdn-ws.content.steamchina.com"),
-    ("DOMAIN", "dl.steam.clngaa.com"),
-    ("DOMAIN", "edge.steam-dns.top.comcast.net"),
-    ("DOMAIN", "lv.queniujq.cn"),
-    ("DOMAIN", "st.dl.bscstorage.net"),
+    ("DOMAIN-SUFFIX", "cdn-ali.content.steamchina.com"),
+    ("DOMAIN-SUFFIX", "cdn-qc.content.steamchina.com"),
+    ("DOMAIN-SUFFIX", "cdn-ws.content.steamchina.com"),
+    ("DOMAIN-SUFFIX", "dl.steam.clngaa.com"),
+    ("DOMAIN-SUFFIX", "edge.steam-dns.top.comcast.net"),
+    ("DOMAIN-SUFFIX", "lv.queniujq.cn"),
+    ("DOMAIN-SUFFIX", "st.dl.bscstorage.net"),
     ("DOMAIN", "st.dl.eccdnx.com"),
-    ("DOMAIN", "steam.cdn.on.net"),
-    ("DOMAIN", "steampipe-kr.akamaized.net"),
-    ("DOMAIN", "steampipe-partner.akamaized.net"),
-    ("DOMAIN", "steampipe-sc.akamaized.net"),
-    ("DOMAIN", "steampipe-tr.akamaized.net"),
-    ("DOMAIN", "steampipe.akamaized.net"),
-    ("DOMAIN", "xz.pphimalayanrt.com"),
+    ("DOMAIN-SUFFIX", "steam.cdn.on.net"),
+    ("DOMAIN-SUFFIX", "steampipe-kr.akamaized.net"),
+    ("DOMAIN-SUFFIX", "steampipe-partner.akamaized.net"),
+    ("DOMAIN-SUFFIX", "steampipe-sc.akamaized.net"),
+    ("DOMAIN-SUFFIX", "steampipe-tr.akamaized.net"),
+    ("DOMAIN-SUFFIX", "steampipe.akamaized.net"),
+    ("DOMAIN-SUFFIX", "xz.pphimalayanrt.com"),
 }
 STALE_DIRECT_RULES = {
     ("DOMAIN-SUFFIX", "dl.steam.ksyna.com"),
@@ -193,7 +193,13 @@ def validate_rule_file(path: Path) -> list[str]:
             errors.append(f"{path}: missing Steam DIRECT rule {','.join(missing)}")
         for stale in sorted(STALE_DIRECT_RULES & rule_bases):
             errors.append(f"{path}: stale DIRECT rule remains {','.join(stale)}")
-        for non_download in sorted(NON_DOWNLOAD_STEAM_RULES & rule_bases):
+        for non_download in sorted(NON_DOWNLOAD_STEAM_RULES):
+            host = non_download[1]
+            if non_download not in rule_bases and not any(
+                kind == "DOMAIN-SUFFIX" and (host == suffix or host.endswith("." + suffix))
+                for kind, suffix in rule_bases
+            ):
+                continue
             errors.append(
                 f"{path}: non-download Steam rule must remain proxied "
                 f"{','.join(non_download)}"

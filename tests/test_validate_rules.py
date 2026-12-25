@@ -8,16 +8,16 @@ from validate_rules import parse_rule, validate_mihomo_config, validate_surge_co
 
 
 class SteamRoutingTests(unittest.TestCase):
-    def test_steam_api_is_not_forced_direct(self):
+    def test_steam_api_and_broadcast_are_not_forced_direct(self):
         direct = Path(__file__).resolve().parents[1] / "rules" / "Direct.list"
         for line in direct.read_text().splitlines():
             if not line.startswith(("DOMAIN,", "DOMAIN-SUFFIX,")):
                 continue
             kind, domain, *_ = line.split(",")
-            host = "api.steampowered.com"
-            self.assertNotEqual(host, domain)
-            if kind == "DOMAIN-SUFFIX":
-                self.assertFalse(host.endswith("." + domain), line)
+            for host in ("api.steampowered.com", "broadcast.st.dl.eccdnx.com"):
+                self.assertNotEqual(host, domain)
+                if kind == "DOMAIN-SUFFIX":
+                    self.assertFalse(host.endswith("." + domain), line)
 
 
 class RuleParsingTests(unittest.TestCase):
