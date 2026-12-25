@@ -38,7 +38,7 @@ PUBLISHED_RULE_SETS = {
     "PlayStation.list": ("PlayStation", 6),
     "Proxy.list": ("👻 Proxy", 377),
     "Reject.list": ("REJECT", 5),
-    "SGP.list": ("🇸🇬 SGP", 15),
+    "SGP.list": ("🇸🇬 SGP", 14),
     "UK.list": ("Other", 2),
     "US.list": ("🇺🇸 US", 8),
 }

@@ -85,7 +85,6 @@ DOMAIN-SUFFIX,api-flowercloud.com
 DOMAIN-SUFFIX,adspower.com
 DOMAIN-SUFFIX,adspower.net
 DOMAIN-SUFFIX,workers.dev
-DOMAIN-SUFFIX,developers.workers.dev
 DOMAIN-SUFFIX,mozilla.net
 IP-CIDR,194.221.250.50/32,no-resolve
 DOMAIN-SUFFIX,yarnpkg.com
